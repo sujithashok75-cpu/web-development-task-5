@@ -1,6 +1,6 @@
 # Website audit report
 
-Site audited: ______________________   Date: ____________   Tool: Lighthouse in Chrome DevTools, mobile mode
+Site audited: Sujith Portfolio (GitHub Pages)   Date: 23 December 2026
 
 ## Scores
 | Category | Before | After |
