@@ -36,4 +36,19 @@ Site audited: Sujith Portfolio (GitHub Pages)   Date: 23 December 2026
 - WAVE (wave.webaim.org): errors found before / after: 0 / 0
 
 ## Summary
-The website performance improved from 92 to 100, and SEO improved from 90 to 100. Accessibility remained at 100, with zero WAVE errors. Best Practices remained at 96 due to browser console errors reported by Lighthouse. Keyboard navigation was tested, and the focus indicator was visible. Further improvements can focus on browser errors and website optimization.
+The website was audited using Google Chrome Lighthouse in mobile mode.
+
+Final Lighthouse results:
+- Performance: 100
+- Accessibility: 100
+- Best Practices: 96
+- SEO: 100
+
+Performance timings:
+- First Contentful Paint (FCP): 1.2 seconds
+- Largest Contentful Paint (LCP): 1.2 seconds
+- Total Blocking Time (TBT): 0 ms
+- Cumulative Layout Shift (CLS): 0
+- Speed Index (SI): 1.8 seconds
+
+The SEO score improved from 90 to 100, and Performance improved from 92 to 100. Accessibility remained at 100, while Best Practices remained at 96.
