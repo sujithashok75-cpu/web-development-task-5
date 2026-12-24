@@ -4,6 +4,13 @@
 
 [Visit Sujith Portfolio](https://sujithashok75-cpu.github.io/)
 
+## Audit Details
+
+- Tool: Google Chrome Lighthouse
+- Audit mode: Mobile
+- Date: 23 December 2026
+- Accessibility checker: WAVE
+
 Site audited: Sujith Portfolio (GitHub Pages)   Date: 23 December 2026
 
 ## Scores
