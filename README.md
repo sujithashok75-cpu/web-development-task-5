@@ -2,7 +2,7 @@
 
 ## Website Audited
 
-[Visit Sujith Portfolio](https://sujithashok75-cpu.github.io/)
+[Visit Sujith Portfolio](https://sujithashok75-cpu.github.io/my-portfolio/)
 
 ## Audit Details
 
