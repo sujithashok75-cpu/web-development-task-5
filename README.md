@@ -10,9 +10,6 @@ Site audited: Sujith Portfolio (GitHub Pages)   Date: 23 December 2026
 | Best Practices | 96 | 96 |
 | SEO | 90 | 100 |
 
-Run Lighthouse 2-3 times and use the middle result: scores move a little between runs. Use an Incognito window so
-browser extensions do not affect the result.
-
 ## Issues found (at least 6)
 | # | Issue (as Lighthouse or WAVE names it) | What it means, in your own words | Fix | Fixed? |
 |---|---|---|---|---|
@@ -22,10 +19,6 @@ browser extensions do not affect the result.
 | 4 | Avoid long main-thread tasks | Lighthouse detected two long tasks on the main thread. | Review JavaScript and reduce long-running tasks. | Not yet verified |
 | 5 | Browser errors were logged to the console | Browser console contains errors during page loading. | Check Chrome DevTools Console and fix the reported errors. | Not yet verified |
 | 6 | The page has a logical tab order | Keyboard navigation needs manual verification. | Test the page using Tab and Shift + Tab keys. | Not yet verified |
-
-Common fixes: resize images to the size they are shown at and convert them to WebP; add width and height to every img;
-loading="lazy" for images below the first screen; fix low-contrast text; add a <title> and a meta description; give
-every link and button a clear name.
 
 ## Keyboard and WAVE checks
 - Tab navigation: All links and interactive elements can be reached using the keyboard. Focus indicator is visible.
